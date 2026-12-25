@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "startsOn": "2026-12-24",
+  "endsOn": "2027-01-09",
+  "minDaysSinceInstall": 0,
+  "excludedStorefronts": [],
+  "offerCode": "NEWYEAR2027",
+  "showsTrial": true
+}
